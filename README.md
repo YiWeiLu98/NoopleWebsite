@@ -2,6 +2,8 @@
 
 Noople Noodle House（牛婆婆面饺荟）餐厅官网，地址 7-3003 Kingsway, Burnaby, BC。
 
+线上网址：https://yiweilu98.github.io/NoopleWebsite/
+
 使用原生 HTML、CSS 和 JavaScript 开发，没有框架，不需要安装依赖或构建。支持电脑、平板和手机。
 
 ## 页面
@@ -20,6 +22,7 @@ Noople Noodle House（牛婆婆面饺荟）餐厅官网，地址 7-3003 Kingsway
 
 ```
 Noople_Website/
+├── index.html               网址入口，自动打开 html/index.html
 ├── html/                    七个页面
 ├── css/style.css            全站样式
 ├── js/script.js             汉堡菜单、轮播、进入动画、相册大图
@@ -55,6 +58,10 @@ python -m http.server 8000 --bind 127.0.0.1
 ```
 
 然后打开 http://127.0.0.1:8000/html/index.html 。如果看到旧内容，按 `Ctrl+F5` 强制刷新。
+
+## 发布
+
+网站通过 GitHub Pages 从 `main` 分支发布。推送到 `main` 后会自动更新，通常需要几分钟。
 
 ## 图片命名规则
 
