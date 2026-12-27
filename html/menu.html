@@ -1,0 +1,1050 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Menu — Noople Noodle House</title>
+  <meta name="description" content="The Noople Noodle House menu: noodles, wontons, dim sum, fish &amp; chips, fried chicken, appetizers, rice bowls and drinks." />
+
+  <link rel="icon" type="image/png" href="../images/brand/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+
+  <!-- 标记 JS 已运行（用于进入动画） -->
+  <script>document.documentElement.className += ' js_on';</script>
+  <!-- 菜品照片还没放入时，自动改用 Logo 占位 -->
+  <script>
+    function usePlaceholder(img) {
+      img.onerror = null;
+      img.alt = '';
+      img.classList.add('is_placeholder');
+      img.src = '../images/brand/logo.png';
+    }
+  </script>
+  <script src="../js/script.js" defer></script>
+</head>
+
+<body>
+
+  <a class="skip_link" href="#main_content">Skip to content</a>
+
+  <!-- 导航栏 -->
+  <header class="nav_bar" id="nav_bar">
+    <div class="nav_container">
+
+      <!-- 导航栏左侧：Logo -->
+      <a class="nav_logo" href="index.html" aria-label="Noople Noodle House home">
+        <img class="nav_logo_img" src="../images/brand/logo.png" alt="Noople Noodle House logo">
+      </a>
+
+      <!-- 导航栏中间：页面链接（电脑端） -->
+      <nav class="nav_links" aria-label="Primary">
+        <a class="nav_link" href="index.html">Home</a>
+        <a class="nav_link is_current" aria-current="page" href="menu.html">Menu</a>
+        <a class="nav_link" href="location.html">Location</a>
+        <a class="nav_link" href="press.html">Press</a>
+        <a class="nav_link" href="team.html">Team</a>
+        <a class="nav_link" href="photos.html">Photos</a>
+        <a class="nav_link" href="catering.html">Catering</a>
+      </nav>
+
+      <!-- 导航栏右侧：社交图标 + Order Now + 汉堡按钮 -->
+      <div class="nav_actions">
+        <div class="nav_social">
+          <a class="social_icon" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg></a>
+          <a class="social_icon social_icon_text" href="#" aria-label="Xiaohongshu">小红书</a>
+        </div>
+
+        <!-- Order Now：暂未连接点餐系统，确定后替换 href -->
+        <a class="order_button nav_order_button" href="#">Order Now</a>
+
+        <button class="nav_toggle" type="button" id="nav_toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav_mobile">
+          <span class="nav_toggle_bar"></span>
+          <span class="nav_toggle_bar"></span>
+          <span class="nav_toggle_bar"></span>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- 手机端菜单 -->
+    <div class="nav_mobile" id="nav_mobile">
+      <nav class="nav_mobile_links" aria-label="Mobile">
+        <a class="nav_mobile_link" href="index.html">Home</a>
+        <a class="nav_mobile_link is_current" aria-current="page" href="menu.html">Menu</a>
+        <a class="nav_mobile_link" href="location.html">Location</a>
+        <a class="nav_mobile_link" href="press.html">Press</a>
+        <a class="nav_mobile_link" href="team.html">Team</a>
+        <a class="nav_mobile_link" href="photos.html">Photos</a>
+        <a class="nav_mobile_link" href="catering.html">Catering</a>
+      </nav>
+
+      <a class="order_button nav_mobile_order" href="#">Order Now</a>
+
+      <div class="nav_mobile_social">
+        <a class="social_icon" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg></a>
+        <a class="social_icon social_icon_text" href="#" aria-label="Xiaohongshu">小红书</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main_content">
+
+    <!-- 页面标题 -->
+    <section class="page_header container fade_item">
+      <h1 class="page_title">Menu</h1>
+      <div class="title_line"></div>
+    </section>
+
+    <div class="container">
+
+      <!-- 菜单分类（点击跳到下方对应分类） -->
+      <nav class="menu_tile_grid" id="menu_categories" aria-label="Menu categories">
+        <a class="menu_tile fade_item" href="#noodles">
+          <!-- 分类图片：把照片放到下面 src 的路径即可自动显示 -->
+          <div class="img_frame ratio_1x1">
+            <img class="img_fill" src="../images/menu/noodles/signatures/hongshaoshuangniu.jpg" alt="" loading="lazy" onerror="usePlaceholder(this)">
+          </div>
+          <div class="menu_tile_name">Noodles</div>
+        </a>
+        <a class="menu_tile fade_item" href="#wontons">
+          <!-- 分类图片：把照片放到下面 src 的路径即可自动显示 -->
+          <div class="img_frame ratio_1x1">
+            <img class="img_fill" src="../images/menu/category-wontons.jpg" alt="" loading="lazy" onerror="usePlaceholder(this)">
+          </div>
+          <div class="menu_tile_name">Wontons</div>
+        </a>
+        <a class="menu_tile fade_item" href="#dim_sum">
+          <!-- 分类图片：把照片放到下面 src 的路径即可自动显示 -->
+          <div class="img_frame ratio_1x1">
+            <img class="img_fill" src="../images/menu/category-dim-sum.jpg" alt="" loading="lazy" onerror="usePlaceholder(this)">
+          </div>
+          <div class="menu_tile_name">Dim Sum</div>
+        </a>
+        <a class="menu_tile fade_item" href="#fish_chicken">
+          <!-- 分类图片：把照片放到下面 src 的路径即可自动显示 -->
+          <div class="img_frame ratio_1x1">
+            <img class="img_fill" src="../images/menu/category-fish-chicken.jpg" alt="" loading="lazy" onerror="usePlaceholder(this)">
+          </div>
+          <div class="menu_tile_name">Fish &amp; Chips / Fried Chicken</div>
+        </a>
+        <a class="menu_tile fade_item" href="#appetizers">
+          <!-- 分类图片：把照片放到下面 src 的路径即可自动显示 -->
+          <div class="img_frame ratio_1x1">
+            <img class="img_fill" src="../images/menu/category-appetizers.jpg" alt="" loading="lazy" onerror="usePlaceholder(this)">
+          </div>
+          <div class="menu_tile_name">Appetizers</div>
+        </a>
+        <a class="menu_tile fade_item" href="#rice_bowls">
+          <!-- 分类图片：把照片放到下面 src 的路径即可自动显示 -->
+          <div class="img_frame ratio_1x1">
+            <img class="img_fill" src="../images/menu/category-rice-bowls.jpg" alt="" loading="lazy" onerror="usePlaceholder(this)">
+          </div>
+          <div class="menu_tile_name">Rice Bowls</div>
+        </a>
+        <a class="menu_tile fade_item" href="#drinks">
+          <!-- 分类图片：把照片放到下面 src 的路径即可自动显示 -->
+          <div class="img_frame ratio_1x1">
+            <img class="img_fill" src="../images/menu/category-drinks.jpg" alt="" loading="lazy" onerror="usePlaceholder(this)">
+          </div>
+          <div class="menu_tile_name">Drinks</div>
+        </a>
+      </nav>
+    </div>
+
+    <!-- 详细菜单
+         图片：每道菜有独立路径 images/menu/分类/菜名.jpg（例如 dim-sum/xiaolongbao.jpg），
+               放入同名 .jpg 即自动显示，没有照片时显示 Logo -->
+
+    <!-- 菜单分类：Noodles 面食系列 -->
+    <section class="menu_category" id="noodles">
+      <div class="container">
+        <div class="menu_category_head fade_item">
+          <div>
+            <h2 class="section_title">Noodles</h2>
+            <p class="menu_category_zh" lang="zh-CN">面食系列</p>
+          </div>
+          <a class="menu_back_link" href="#menu_categories">Back to categories ↑</a>
+        </div>
+        <p class="menu_note">Each bowl contains 190 g of noodles, and extra noodles are served without additional seasoning.</p>
+
+        <!-- Signatures 特色招牌 -->
+        <div class="menu_group_head">
+          <h3 class="menu_group_title">Signatures <span lang="zh-CN">特色招牌</span></h3>
+        </div>
+        <div class="menu_card_grid">
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/noodles/signatures/qingdunshuangniu.jpg" alt="Beef &amp; Beef Tendon Noodle Soup in Clear Broth" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h4 class="menu_card_name">Beef &amp; Beef Tendon Noodle Soup in Clear Broth</h4>
+                <p class="menu_card_zh"><span class="menu_card_code">S1</span> <span lang="zh-CN">清炖双拼牛肉面</span></p>
+              </div>
+              <p class="menu_card_price">$17.99</p>
+            </div>
+          </article>
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/noodles/signatures/hongshaoshuangniu.jpg" alt="Spicy Braised Beef &amp; Beef Tendon Noodle Soup" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h4 class="menu_card_name">Spicy Braised Beef &amp; Beef Tendon Noodle Soup</h4>
+                <p class="menu_card_zh"><span class="menu_card_code">S2</span> <span lang="zh-CN">川味红烧双拼牛肉面</span></p>
+              </div>
+              <p class="menu_card_price">$17.99</p>
+            </div>
+          </article>
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/noodles/signatures/wanza.jpg" alt="Chongqing Dry Noodles with Minced Pork and Peas" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h4 class="menu_card_name">Chongqing Dry Noodles with Minced Pork and Peas</h4>
+                <p class="menu_card_zh"><span class="menu_card_code">D1</span> <span lang="zh-CN">重庆豌豆杂酱面</span></p>
+              </div>
+              <p class="menu_card_price">$12.99</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Noodle Soups 汤面 -->
+        <div class="menu_group_head">
+          <h3 class="menu_group_title">Noodle Soups <span lang="zh-CN">汤面</span></h3>
+        </div>
+        <div class="menu_card_grid">
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/noodles/noodle-soups/hongshaoniurou.jpg" alt="Spicy Braised Beef Noodle Soup" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h4 class="menu_card_name">Spicy Braised Beef Noodle Soup</h4>
+                <p class="menu_card_zh"><span class="menu_card_code">S3</span> <span lang="zh-CN">川味红烧牛肉面</span></p>
+              </div>
+              <p class="menu_card_price">$15.99</p>
+            </div>
+          </article>
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/noodles/noodle-soups/feichang.jpg" alt="Spicy Braised Pork Intestine Noodle Soup" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h4 class="menu_card_name">Spicy Braised Pork Intestine Noodle Soup</h4>
+                <p class="menu_card_zh"><span class="menu_card_code">S4</span> <span lang="zh-CN">川味红烧肥肠面</span></p>
+              </div>
+              <p class="menu_card_price">$15.99</p>
+            </div>
+          </article>
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/noodles/noodle-soups/qingdunniurou.jpg" alt="Clear Broth Beef Noodle Soup" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h4 class="menu_card_name">Clear Broth Beef Noodle Soup</h4>
+                <p class="menu_card_zh"><span class="menu_card_code">S5</span> <span lang="zh-CN">清炖牛肉面</span></p>
+              </div>
+              <p class="menu_card_price">$12.99</p>
+            </div>
+          </article>
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/noodles/noodle-soups/yuntunmian.jpg" alt="Prawn &amp; Pork Wonton Noodle Soup (6 pcs)" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h4 class="menu_card_name">Prawn &amp; Pork Wonton Noodle Soup (6 pcs)</h4>
+                <p class="menu_card_zh"><span class="menu_card_code">S6</span> <span lang="zh-CN">鲜虾猪肉云吞面</span></p>
+              </div>
+              <p class="menu_card_price">$13.99</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Dry Noodles 拌面 -->
+        <div class="menu_group_head">
+          <h3 class="menu_group_title">Dry Noodles <span lang="zh-CN">拌面</span></h3>
+        </div>
+        <div class="menu_card_grid">
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/noodles/dry-noodles/zajiang.jpg" alt="Chongqing Dry Noodles with Minced Pork" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h4 class="menu_card_name">Chongqing Dry Noodles with Minced Pork</h4>
+                <p class="menu_card_zh"><span class="menu_card_code">D2</span> <span lang="zh-CN">重庆杂酱面</span></p>
+              </div>
+              <p class="menu_card_price">$11.99</p>
+            </div>
+          </article>
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/noodles/dry-noodles/dandan.jpg" alt="Dandan Noodles (Meat-Free)" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h4 class="menu_card_name">Dandan Noodles (Meat-Free)</h4>
+                <p class="menu_card_zh"><span class="menu_card_code">D3</span> <span lang="zh-CN">担担面</span></p>
+              </div>
+              <p class="menu_card_price">$10.99</p>
+            </div>
+          </article>
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/noodles/dry-noodles/congyouzhupai.jpg" alt="Scallion Oil Dry Noodles with Crispy Pork Cutlet" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h4 class="menu_card_name">Scallion Oil Dry Noodles with Crispy Pork Cutlet</h4>
+                <p class="menu_card_zh"><span class="menu_card_code">D4</span> <span lang="zh-CN">葱油拌面加大猪排</span></p>
+              </div>
+              <p class="menu_card_price">$15.99</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Value Combo 超值套餐 -->
+        <div class="menu_panel">
+        <div class="menu_group_head">
+          <h3 class="menu_group_title">Value Combo <span lang="zh-CN">超值套餐</span></h3>
+          <p class="menu_note">Combos are only available with a noodle dish.</p>
+        </div>
+        <div class="menu_card_grid is_combo">
+          <article class="menu_card is_compact fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/noodles/combos/eggcombo.jpg" alt="Egg Combo" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h4 class="menu_card_name">Egg Combo</h4>
+                <p class="menu_card_zh"><span lang="zh-CN">煎蛋组合</span></p>
+                <p class="menu_card_desc">1 Iced Green Tea or Soft Drink + 1 Fried Egg</p>
+              </div>
+              <p class="menu_card_price">+$4.99</p>
+            </div>
+          </article>
+          <article class="menu_card is_compact fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/noodles/combos/springrollcombo.jpg" alt="Spring Roll Combo" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h4 class="menu_card_name">Spring Roll Combo</h4>
+                <p class="menu_card_zh"><span lang="zh-CN">春卷组合</span></p>
+                <p class="menu_card_desc">1 Iced Green Tea or Soft Drink + 3 Spring Rolls</p>
+              </div>
+              <p class="menu_card_price">+$4.99</p>
+            </div>
+          </article>
+        </div>
+        </div>
+
+        <!-- Add-ons 加料 -->
+        <div class="menu_group_head">
+          <h3 class="menu_group_title">Add-ons <span lang="zh-CN">加料</span></h3>
+          <p class="menu_note">Add-ons are only available with a noodle dish.</p>
+        </div>
+        <div class="menu_card_grid is_compact_grid">
+          <article class="menu_card is_compact fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/noodles/add-ons/jialiao-quanjiafu.jpg" alt="Braised Four Meats" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h4 class="menu_card_name">Braised Four Meats</h4>
+                <p class="menu_card_zh"><span class="menu_card_code">A1</span> <span lang="zh-CN">川味全家福（牛肉、牛筋、肥肠、杂酱）</span></p>
+              </div>
+              <p class="menu_card_price">$12.99</p>
+            </div>
+          </article>
+          <article class="menu_card is_compact fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/noodles/add-ons/jialiao-hongshaoniurou.jpg" alt="Braised Beef" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h4 class="menu_card_name">Braised Beef</h4>
+                <p class="menu_card_zh"><span class="menu_card_code">A2</span> <span lang="zh-CN">川味红烧牛肉</span></p>
+              </div>
+              <p class="menu_card_price">$4.99</p>
+            </div>
+          </article>
+          <article class="menu_card is_compact fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/noodles/add-ons/jialiao-hongshaoniujin.jpg" alt="Braised Beef Tendon" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h4 class="menu_card_name">Braised Beef Tendon</h4>
+                <p class="menu_card_zh"><span class="menu_card_code">A3</span> <span lang="zh-CN">川味红烧牛筋</span></p>
+              </div>
+              <p class="menu_card_price">$4.99</p>
+            </div>
+          </article>
+          <article class="menu_card is_compact fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/noodles/add-ons/jialiao-hongshaofeichang.jpg" alt="Braised Pork Intestines" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h4 class="menu_card_name">Braised Pork Intestines</h4>
+                <p class="menu_card_zh"><span class="menu_card_code">A4</span> <span lang="zh-CN">川味红烧肥肠</span></p>
+              </div>
+              <p class="menu_card_price">$4.99</p>
+            </div>
+          </article>
+          <article class="menu_card is_compact fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/noodles/add-ons/jialiao-qingdunniurou.jpg" alt="Clear Broth Beef" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h4 class="menu_card_name">Clear Broth Beef</h4>
+                <p class="menu_card_zh"><span class="menu_card_code">A5</span> <span lang="zh-CN">清炖牛肉</span></p>
+              </div>
+              <p class="menu_card_price">$4.99</p>
+            </div>
+          </article>
+          <article class="menu_card is_compact fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/noodles/add-ons/jialiao-qingdunniujin.jpg" alt="Clear Broth Beef Tendon" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h4 class="menu_card_name">Clear Broth Beef Tendon</h4>
+                <p class="menu_card_zh"><span class="menu_card_code">A6</span> <span lang="zh-CN">清炖牛筋</span></p>
+              </div>
+              <p class="menu_card_price">$4.99</p>
+            </div>
+          </article>
+          <article class="menu_card is_compact fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/noodles/add-ons/jialiao-jiandan.jpg" alt="Fried Egg" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h4 class="menu_card_name">Fried Egg</h4>
+                <p class="menu_card_zh"><span class="menu_card_code">A7</span> <span lang="zh-CN">煎蛋</span></p>
+              </div>
+              <p class="menu_card_price">$1.50</p>
+            </div>
+          </article>
+          <article class="menu_card is_compact fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/noodles/add-ons/jialiao-roumo.jpg" alt="Minced Pork" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h4 class="menu_card_name">Minced Pork</h4>
+                <p class="menu_card_zh"><span class="menu_card_code">A8</span> <span lang="zh-CN">杂酱肉末</span></p>
+              </div>
+              <p class="menu_card_price">$2.50</p>
+            </div>
+          </article>
+          <article class="menu_card is_compact fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/noodles/add-ons/jialiao-jiamian.jpg" alt="Extra Noodles (100 g)" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h4 class="menu_card_name">Extra Noodles (100 g)</h4>
+                <p class="menu_card_zh"><span class="menu_card_code">A9</span> <span lang="zh-CN">加面（100克）</span></p>
+              </div>
+              <p class="menu_card_price">$1.99</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- 菜单分类：Wontons 馄饨系列 -->
+    <section class="menu_category" id="wontons">
+      <div class="container">
+        <div class="menu_category_head fade_item">
+          <div>
+            <h2 class="section_title">Wontons</h2>
+            <p class="menu_category_zh" lang="zh-CN">馄饨系列</p>
+          </div>
+          <a class="menu_back_link" href="#menu_categories">Back to categories ↑</a>
+        </div>
+
+        <!-- Wontons 馄饨系列 -->
+        <div class="menu_card_grid">
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/wontons/hongyouzhurou.jpg" alt="Pork Wontons in Chili Sauce (15 pcs)" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h3 class="menu_card_name">Pork Wontons in Chili Sauce (15 pcs)</h3>
+                <p class="menu_card_zh"><span class="menu_card_code">W1</span> <span lang="zh-CN">红油猪肉小馄饨（15个）</span></p>
+              </div>
+              <p class="menu_card_price">$10.99</p>
+            </div>
+          </article>
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/wontons/hongyouxianxia.jpg" alt="Pork &amp; Shrimp Wontons in Chili Sauce (13 pcs)" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h3 class="menu_card_name">Pork &amp; Shrimp Wontons in Chili Sauce (13 pcs)</h3>
+                <p class="menu_card_zh"><span class="menu_card_code">W2</span> <span lang="zh-CN">红油鲜虾猪肉抄手（13个）</span></p>
+              </div>
+              <p class="menu_card_price">$13.99</p>
+            </div>
+          </article>
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/wontons/qingtangzhurou.jpg" alt="Pork Wontons in Clear Soup (15 pcs)" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h3 class="menu_card_name">Pork Wontons in Clear Soup (15 pcs)</h3>
+                <p class="menu_card_zh"><span class="menu_card_code">W3</span> <span lang="zh-CN">清汤猪肉云吞（15个）</span></p>
+              </div>
+              <p class="menu_card_price">$10.99</p>
+            </div>
+          </article>
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/wontons/qingtangxianxia.jpg" alt="Pork &amp; Shrimp Wontons in Clear Soup (13 pcs)" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h3 class="menu_card_name">Pork &amp; Shrimp Wontons in Clear Soup (13 pcs)</h3>
+                <p class="menu_card_zh"><span class="menu_card_code">W4</span> <span lang="zh-CN">清汤鲜虾猪肉云吞（13个）</span></p>
+              </div>
+              <p class="menu_card_price">$13.99</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- 菜单分类：Dim Sum 点心系列 -->
+    <section class="menu_category" id="dim_sum">
+      <div class="container">
+        <div class="menu_category_head fade_item">
+          <div>
+            <h2 class="section_title">Dim Sum</h2>
+            <p class="menu_category_zh" lang="zh-CN">点心系列</p>
+          </div>
+          <a class="menu_back_link" href="#menu_categories">Back to categories ↑</a>
+        </div>
+
+        <!-- Dim Sum 点心系列 -->
+        <div class="menu_card_grid">
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/dim-sum/xiaolongbao.jpg" alt="Pork Soup Dumplings (XLB)" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h3 class="menu_card_name">Pork Soup Dumplings (XLB)</h3>
+                <p class="menu_card_zh"><span class="menu_card_code">B1</span> <span lang="zh-CN">猪肉小笼包</span></p>
+              </div>
+            </div>
+            <div class="menu_card_body">
+              <ul class="menu_card_options">
+                <li><span>1 Basket</span><span class="menu_card_price">$9.99</span></li>
+                <li><span>2 Baskets</span><span class="menu_card_price">$15.47</span></li>
+              </ul>
+              <p class="menu_card_desc">6 pcs per basket. Cooking time: approx. 8 min.</p>
+              <p class="menu_card_desc">Order two baskets of XLB together to receive the discount. Any baskets added later are charged at regular price.</p>
+            </div>
+          </article>
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/dim-sum/jiangroubao.jpg" alt="BBQ Pork Bao" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h3 class="menu_card_name">BBQ Pork Bao</h3>
+                <p class="menu_card_zh"><span class="menu_card_code">B2</span> <span lang="zh-CN">酱肉包</span></p>
+              </div>
+            </div>
+            <div class="menu_card_body">
+              <ul class="menu_card_options">
+                <li><span>1 pc</span><span class="menu_card_price">$1.99</span></li>
+              </ul>
+              <p class="menu_card_promo">Buy 5, Get 1 Free</p>
+              <p class="menu_card_desc">Cooking time: approx. 10 min.</p>
+            </div>
+          </article>
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/dim-sum/xianroubao.jpg" alt="Juicy Pork Bao" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h3 class="menu_card_name">Juicy Pork Bao</h3>
+                <p class="menu_card_zh"><span class="menu_card_code">B3</span> <span lang="zh-CN">鲜肉包</span></p>
+              </div>
+            </div>
+            <div class="menu_card_body">
+              <ul class="menu_card_options">
+                <li><span>1 pc</span><span class="menu_card_price">$1.99</span></li>
+              </ul>
+              <p class="menu_card_promo">Buy 5, Get 1 Free</p>
+              <p class="menu_card_desc">Cooking time: approx. 10 min.</p>
+            </div>
+          </article>
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/dim-sum/xiajiao.jpg" alt="Har Gow (5 pcs)" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h3 class="menu_card_name">Har Gow (5 pcs)</h3>
+                <p class="menu_card_zh"><span class="menu_card_code">B4</span> <span lang="zh-CN">虾饺</span></p>
+              </div>
+              <p class="menu_card_price">$9.99</p>
+            </div>
+            <div class="menu_card_body">
+              <p class="menu_card_desc">Cooking time: approx. 10 min.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- 菜单分类：Fish & Chips / Fried Chicken 炸鱼配薯条 / 炸鸡 -->
+    <section class="menu_category" id="fish_chicken">
+      <div class="container">
+        <div class="menu_category_head fade_item">
+          <div>
+            <h2 class="section_title">Fish &amp; Chips / Fried Chicken</h2>
+            <p class="menu_category_zh" lang="zh-CN">炸鱼配薯条 / 炸鸡</p>
+          </div>
+          <a class="menu_back_link" href="#menu_categories">Back to categories ↑</a>
+        </div>
+
+        <!-- Fish & Chips 炸鱼配薯条 -->
+        <div class="menu_group_head">
+          <h3 class="menu_group_title">Fish &amp; Chips <span lang="zh-CN">炸鱼配薯条</span></h3>
+          <p class="menu_note">Longer fillets may occasionally break during frying.</p>
+        </div>
+        <div class="menu_card_grid">
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/fish-and-chips/cod.jpg" alt="Cod &amp; Chips" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h4 class="menu_card_name">Cod &amp; Chips</h4>
+                <p class="menu_card_zh"><span class="menu_card_code">F1</span> <span lang="zh-CN">鳕鱼+薯条</span></p>
+              </div>
+            </div>
+            <div class="menu_card_body">
+              <ul class="menu_card_options">
+                <li><span>1 whole fillet + fries</span><span class="menu_card_price">$16.99</span></li>
+                <li><span>2 whole fillets + fries</span><span class="menu_card_price">$23.99</span></li>
+              </ul>
+            </div>
+          </article>
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/fish-and-chips/pollock.jpg" alt="Pollock &amp; Chips" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h4 class="menu_card_name">Pollock &amp; Chips</h4>
+                <p class="menu_card_zh"><span class="menu_card_code">F2</span> <span lang="zh-CN">阿拉斯加狭鳕+薯条</span></p>
+              </div>
+            </div>
+            <div class="menu_card_body">
+              <ul class="menu_card_options">
+                <li><span>1 whole fillet + fries</span><span class="menu_card_price">$13.99</span></li>
+                <li><span>2 whole fillets + fries</span><span class="menu_card_price">$19.99</span></li>
+              </ul>
+            </div>
+          </article>
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/fish-and-chips/basa.jpg" alt="Basa &amp; Chips" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h4 class="menu_card_name">Basa &amp; Chips</h4>
+                <p class="menu_card_zh"><span class="menu_card_code">F3</span> <span lang="zh-CN">巴沙鱼+薯条</span></p>
+              </div>
+            </div>
+            <div class="menu_card_body">
+              <ul class="menu_card_options">
+                <li><span>1 hand-battered fillet + fries</span><span class="menu_card_price">$8.00</span></li>
+                <li><span>2 hand-battered fillets + fries</span><span class="menu_card_price">$13.50</span></li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <!-- Upgrade Your Side 配菜升级 -->
+        <div class="menu_panel menu_offer fade_item">
+          <div>
+            <h3 class="menu_group_title">Upgrade Your Side <span lang="zh-CN">配菜升级</span></h3>
+            <p class="menu_note">Swap fries for onion rings with any fish &amp; chips order.</p>
+          </div>
+          <p class="menu_card_price">+$3.99</p>
+        </div>
+
+        <!-- Fried Chicken 炸鸡 -->
+        <div class="menu_group_head">
+          <h3 class="menu_group_title">Fried Chicken <span lang="zh-CN">炸鸡</span></h3>
+        </div>
+        <div class="menu_card_grid">
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/fried-chicken/friedchicken.jpg" alt="Noople Signature Fried Chicken" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h4 class="menu_card_name">Noople Signature Fried Chicken</h4>
+                <p class="menu_card_zh"><span class="menu_card_code">F4</span> <span lang="zh-CN">NOOPLE 特色炸鸡</span></p>
+              </div>
+              <p class="menu_card_price">$11.99</p>
+            </div>
+          </article>
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/fried-chicken/yansuji.jpg" alt="Taiwanese Popcorn Chicken" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h4 class="menu_card_name">Taiwanese Popcorn Chicken</h4>
+                <p class="menu_card_zh"><span class="menu_card_code">F5</span> <span lang="zh-CN">台式盐酥鸡</span></p>
+              </div>
+              <p class="menu_card_price">$10.99</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Add Fries 加购薯条 -->
+        <div class="menu_panel menu_offer fade_item">
+          <div>
+            <h3 class="menu_group_title">Add Fries <span lang="zh-CN">加购薯条</span></h3>
+            <p class="menu_note">Add fries to any fried chicken order.</p>
+          </div>
+          <p class="menu_card_price">+$2.99</p>
+        </div>
+      </div>
+    </section>
+    <!-- 菜单分类：Appetizers 小吃 -->
+    <section class="menu_category" id="appetizers">
+      <div class="container">
+        <div class="menu_category_head fade_item">
+          <div>
+            <h2 class="section_title">Appetizers</h2>
+            <p class="menu_category_zh" lang="zh-CN">小吃</p>
+          </div>
+          <a class="menu_back_link" href="#menu_categories">Back to categories ↑</a>
+        </div>
+
+        <!-- Appetizers 小吃 -->
+        <div class="menu_card_grid">
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/appetizers/maodou.jpg" alt="Salted Edamame" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h3 class="menu_card_name">Salted Edamame</h3>
+                <p class="menu_card_zh"><span class="menu_card_code">P1</span> <span lang="zh-CN">盐水毛豆</span></p>
+              </div>
+              <p class="menu_card_price">$5.50</p>
+            </div>
+          </article>
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/appetizers/jianghuanggua.jpg" alt="Marinated Cucumber Salad" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h3 class="menu_card_name">Marinated Cucumber Salad</h3>
+                <p class="menu_card_zh"><span class="menu_card_code">P2</span> <span lang="zh-CN">酱黄瓜</span></p>
+              </div>
+              <p class="menu_card_price">$5.50</p>
+            </div>
+          </article>
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/appetizers/chunjuan.jpg" alt="Vegetable Spring Rolls" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h3 class="menu_card_name">Vegetable Spring Rolls</h3>
+                <p class="menu_card_zh"><span class="menu_card_code">P3</span> <span lang="zh-CN">炸素春卷</span></p>
+              </div>
+              <p class="menu_card_price">$5.99</p>
+            </div>
+          </article>
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/appetizers/onionrings.jpg" alt="Onion Rings" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h3 class="menu_card_name">Onion Rings</h3>
+                <p class="menu_card_zh"><span class="menu_card_code">P4</span> <span lang="zh-CN">洋葱圈</span></p>
+              </div>
+              <p class="menu_card_price">$6.50</p>
+            </div>
+          </article>
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/appetizers/friedprawns.jpg" alt="Fried Prawns (8 pcs)" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h3 class="menu_card_name">Fried Prawns (8 pcs)</h3>
+                <p class="menu_card_zh"><span class="menu_card_code">P5</span> <span lang="zh-CN">炸虾（8个）</span></p>
+              </div>
+              <p class="menu_card_price">$6.99</p>
+            </div>
+          </article>
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/appetizers/fries.jpg" alt="Large French Fries" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h3 class="menu_card_name">Large French Fries</h3>
+                <p class="menu_card_zh"><span class="menu_card_code">P6</span> <span lang="zh-CN">大份薯条</span></p>
+              </div>
+              <p class="menu_card_price">$3.99</p>
+            </div>
+          </article>
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/appetizers/dianfenchang.jpg" alt="Asian-Style Sausages (2 pcs)" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h3 class="menu_card_name">Asian-Style Sausages (2 pcs)</h3>
+                <p class="menu_card_zh"><span class="menu_card_code">P7</span> <span lang="zh-CN">淀粉肠（2根）</span></p>
+              </div>
+              <p class="menu_card_price">$3.50</p>
+            </div>
+          </article>
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/appetizers/bingfen.jpg" alt="Ice Jelly with Brown Sugar Syrup" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h3 class="menu_card_name">Ice Jelly with Brown Sugar Syrup</h3>
+                <p class="menu_card_zh"><span class="menu_card_code">P8</span> <span lang="zh-CN">红糖冰粉</span></p>
+              </div>
+              <p class="menu_card_price">$4.99</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- 菜单分类：Rice Bowls 餐盒 -->
+    <section class="menu_category" id="rice_bowls">
+      <div class="container">
+        <div class="menu_category_head fade_item">
+          <div>
+            <h2 class="section_title">Rice Bowls</h2>
+            <p class="menu_category_zh" lang="zh-CN">餐盒</p>
+          </div>
+          <a class="menu_back_link" href="#menu_categories">Back to categories ↑</a>
+        </div>
+        <p class="menu_note">Both rice bowls are served with green tea and seasonal vegetables.</p>
+
+        <!-- Rice Bowls 餐盒 -->
+        <div class="menu_card_grid">
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/rice-bowls/yansujifan.jpg" alt="Salt &amp; Pepper Chicken Rice Bowl" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h3 class="menu_card_name">Salt &amp; Pepper Chicken Rice Bowl</h3>
+                <p class="menu_card_zh"><span class="menu_card_code">R1</span> <span lang="zh-CN">盐酥鸡饭</span></p>
+              </div>
+              <p class="menu_card_price">$15.99</p>
+            </div>
+          </article>
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/rice-bowls/zhupaifan.jpg" alt="Crispy Pork Cutlet Rice Bowl" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h3 class="menu_card_name">Crispy Pork Cutlet Rice Bowl</h3>
+                <p class="menu_card_zh"><span class="menu_card_code">R2</span> <span lang="zh-CN">炸猪排饭</span></p>
+              </div>
+              <p class="menu_card_price">$15.99</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- 菜单分类：Drinks 饮品 -->
+    <section class="menu_category" id="drinks">
+      <div class="container">
+        <div class="menu_category_head fade_item">
+          <div>
+            <h2 class="section_title">Drinks</h2>
+            <p class="menu_category_zh" lang="zh-CN">饮品</p>
+          </div>
+          <a class="menu_back_link" href="#menu_categories">Back to categories ↑</a>
+        </div>
+
+        <!-- Drinks 饮品 -->
+        <div class="menu_card_grid">
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/drinks/youzicha.jpg" alt="Hot Honey Citron Tea" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h3 class="menu_card_name">Hot Honey Citron Tea</h3>
+                <p class="menu_card_zh"><span class="menu_card_code">T1</span> <span lang="zh-CN">蜂蜜柚子茶</span></p>
+              </div>
+              <p class="menu_card_price">$5.99</p>
+            </div>
+          </article>
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/drinks/ningmengcha.jpg" alt="Iced Lemon Tea" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h3 class="menu_card_name">Iced Lemon Tea</h3>
+                <p class="menu_card_zh"><span class="menu_card_code">T2</span> <span lang="zh-CN">冰柠檬红茶</span></p>
+              </div>
+              <p class="menu_card_price">$4.99</p>
+            </div>
+          </article>
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/drinks/lvcha.jpg" alt="House Special Iced Green Tea" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h3 class="menu_card_name">House Special Iced Green Tea</h3>
+                <p class="menu_card_zh"><span class="menu_card_code">T3</span> <span lang="zh-CN">每日特调绿茶</span></p>
+              </div>
+              <p class="menu_card_price">$4.99</p>
+            </div>
+          </article>
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/drinks/dongguacha.jpg" alt="Winter Melon Tea (Limited Availability)" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h3 class="menu_card_name">Winter Melon Tea (Limited Availability)</h3>
+                <p class="menu_card_zh"><span class="menu_card_code">T4</span> <span lang="zh-CN">冬瓜茶</span></p>
+              </div>
+              <p class="menu_card_price">$4.99</p>
+            </div>
+          </article>
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/drinks/softdrinks.jpg" alt="Soft Drinks" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h3 class="menu_card_name">Soft Drinks</h3>
+                <p class="menu_card_zh"><span class="menu_card_code">T5</span> <span lang="zh-CN">汽水</span></p>
+              </div>
+              <p class="menu_card_price">$2.99</p>
+            </div>
+          </article>
+          <article class="menu_card fade_item">
+            <div class="img_frame menu_card_media">
+              <img class="img_fill" src="../images/menu/drinks/water.jpg" alt="Bottled Water" loading="lazy" onerror="usePlaceholder(this)">
+            </div>
+            <div class="menu_card_head">
+              <div class="menu_card_title">
+                <h3 class="menu_card_name">Bottled Water</h3>
+                <p class="menu_card_zh"><span class="menu_card_code">T6</span> <span lang="zh-CN">矿泉水</span></p>
+              </div>
+              <p class="menu_card_price">$0.99</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <div class="container menu_page_end">
+      <p class="menu_notice fade_item">Photo Disclaimer: Photos are for illustrative purposes only. Actual dishes may vary.</p>
+      <p class="menu_notice fade_item">Menu items may contain allergens or come into contact with allergens during preparation. Please inform our staff of any food allergies before ordering.</p>
+    </div>
+
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="footer_section">
+    <div class="container footer_container">
+
+      <!-- 页脚：品牌 -->
+      <div class="footer_brand">
+        <img class="footer_logo_img" src="../images/brand/logo.png" alt="Noople Noodle House logo" loading="lazy">
+        <div class="footer_brand_text">
+          <p class="footer_name">Noople Noodle House</p>
+          <p class="footer_desc">
+            Noople Noodle House brings you a relaxed, no-rush dining experience,
+            featuring fresh noodles and crispy fried fish made to order.
+          </p>
+        </div>
+      </div>
+
+      <!-- 页脚：地址和电话 -->
+      <div class="footer_col">
+        <h2 class="footer_title">Visit</h2>
+        <div class="footer_visit">
+          <p class="footer_text">7-3003 Kingsway<br>Burnaby, BC</p>
+          <a class="footer_link" href="tel:+16044337807">604-433-7807</a>
+        </div>
+      </div>
+
+      <!-- 页脚：页面链接 -->
+      <div class="footer_col">
+        <h2 class="footer_title">Explore</h2>
+        <nav class="footer_links" aria-label="Footer">
+          <a class="footer_link" href="index.html">Home</a>
+          <a class="footer_link" href="menu.html">Menu</a>
+          <a class="footer_link" href="location.html">Location</a>
+          <a class="footer_link" href="press.html">Press</a>
+          <a class="footer_link" href="team.html">Team</a>
+          <a class="footer_link" href="photos.html">Photos</a>
+          <a class="footer_link" href="catering.html">Catering</a>
+        </nav>
+      </div>
+
+      <!-- 页脚：社交媒体（链接待确认，确定后替换 href） -->
+      <div class="footer_col">
+        <h2 class="footer_title">Follow</h2>
+        <div class="footer_social">
+          <a class="footer_social_link" href="#">
+            <span class="footer_social_icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="0.6" fill="currentColor"/></svg></span>
+            <span>Instagram</span>
+          </a>
+          <a class="footer_social_link" href="#" aria-label="小红书 Xiaohongshu">
+            <span class="footer_social_icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M8 8.6h6.6v3.2M6.8 11.8h10v2.9q0 1.2-1.6 1M11.4 6.2v11.6M16 6.6l.9.9"/></svg></span>
+            <span lang="zh-Hans">小红书</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="container">
+      <div class="footer_bottom">
+        <p>© 2026 Noople Noodle House</p>
+        <p>No Rush, Be Fresh</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

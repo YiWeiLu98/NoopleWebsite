@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Catering — Noople Noodle House</title>
+  <meta name="description" content="Catering from Noople Noodle House for groups of 6–30 people." />
+
+  <link rel="icon" type="image/png" href="../images/brand/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+
+  <!-- 标记 JS 已运行（用于进入动画） -->
+  <script>document.documentElement.className += ' js_on';</script>
+  <script src="../js/script.js" defer></script>
+</head>
+
+<body>
+
+  <a class="skip_link" href="#main_content">Skip to content</a>
+
+  <!-- 导航栏 -->
+  <header class="nav_bar" id="nav_bar">
+    <div class="nav_container">
+
+      <!-- 导航栏左侧：Logo -->
+      <a class="nav_logo" href="index.html" aria-label="Noople Noodle House home">
+        <img class="nav_logo_img" src="../images/brand/logo.png" alt="Noople Noodle House logo">
+      </a>
+
+      <!-- 导航栏中间：页面链接（电脑端） -->
+      <nav class="nav_links" aria-label="Primary">
+        <a class="nav_link" href="index.html">Home</a>
+        <a class="nav_link" href="menu.html">Menu</a>
+        <a class="nav_link" href="location.html">Location</a>
+        <a class="nav_link" href="press.html">Press</a>
+        <a class="nav_link" href="team.html">Team</a>
+        <a class="nav_link" href="photos.html">Photos</a>
+        <a class="nav_link is_current" aria-current="page" href="catering.html">Catering</a>
+      </nav>
+
+      <!-- 导航栏右侧：社交图标 + Order Now + 汉堡按钮 -->
+      <div class="nav_actions">
+        <div class="nav_social">
+          <a class="social_icon" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg></a>
+          <a class="social_icon social_icon_text" href="#" aria-label="Xiaohongshu">小红书</a>
+        </div>
+
+        <!-- Order Now：暂未连接点餐系统，确定后替换 href -->
+        <a class="order_button nav_order_button" href="#">Order Now</a>
+
+        <button class="nav_toggle" type="button" id="nav_toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav_mobile">
+          <span class="nav_toggle_bar"></span>
+          <span class="nav_toggle_bar"></span>
+          <span class="nav_toggle_bar"></span>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- 手机端菜单 -->
+    <div class="nav_mobile" id="nav_mobile">
+      <nav class="nav_mobile_links" aria-label="Mobile">
+        <a class="nav_mobile_link" href="index.html">Home</a>
+        <a class="nav_mobile_link" href="menu.html">Menu</a>
+        <a class="nav_mobile_link" href="location.html">Location</a>
+        <a class="nav_mobile_link" href="press.html">Press</a>
+        <a class="nav_mobile_link" href="team.html">Team</a>
+        <a class="nav_mobile_link" href="photos.html">Photos</a>
+        <a class="nav_mobile_link is_current" aria-current="page" href="catering.html">Catering</a>
+      </nav>
+
+      <a class="order_button nav_mobile_order" href="#">Order Now</a>
+
+      <div class="nav_mobile_social">
+        <a class="social_icon" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg></a>
+        <a class="social_icon social_icon_text" href="#" aria-label="Xiaohongshu">小红书</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main_content">
+
+    <!-- 页面标题 -->
+    <section class="page_header container fade_item">
+      <h1 class="page_title">Catering</h1>
+      <div class="title_line"></div>
+      <p class="page_intro">Flexible catering for groups, office lunches, celebrations and special events.</p>
+    </section>
+
+    <div class="container">
+
+      <div class="catering_columns">
+        <!-- 左侧：团体订餐 -->
+        <div class="catering_column fade_item">
+          <h2 class="catering_column_title">Group Catering</h2>
+          <!-- 图片占位：团体订餐照片（换图时修改 src 并删除 is_placeholder） -->
+          <div class="img_frame ratio_4x3">
+            <img class="img_fill is_placeholder" src="../images/brand/logo.png" alt="Noople Noodle House logo" loading="lazy">
+          </div>
+          <div class="catering_text">
+            <p>Perfect for group gatherings, celebrations, and casual get-togethers. Designed for sharing and enjoying together.</p>
+          </div>
+        </div>
+
+        <!-- 右侧：公司和活动 -->
+        <div class="catering_column fade_item">
+          <h2 class="catering_column_title">Office &amp; Events</h2>
+          <!-- 图片占位：公司和活动订餐照片（换图时修改 src 并删除 is_placeholder） -->
+          <div class="img_frame ratio_4x3">
+            <img class="img_fill is_placeholder" src="../images/brand/logo.png" alt="Noople Noodle House logo" loading="lazy">
+          </div>
+          <div class="catering_text">
+            <p>Ideal for office lunches, team events, and private functions. Flexible portions and customizable menu options available.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 联系方式 -->
+      <section class="catering_contact fade_item">
+        <h2 class="section_title">Catering Requests</h2>
+        <p class="info_text">We cater for groups of 6–30 people.</p>
+        <p class="info_text">
+          Contact us at <a class="info_link" href="mailto:nooplehouse@gmail.com">nooplehouse@gmail.com</a>
+          or <a class="info_link" href="tel:+16044337807">604-433-7807</a>.
+        </p>
+        <p class="info_text">We look forward to hearing from you!</p>
+        <div class="button_row">
+          <a class="outline_button" href="mailto:nooplehouse@gmail.com">Email Us</a>
+        </div>
+      </section>
+
+    </div>
+
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="footer_section">
+    <div class="container footer_container">
+
+      <!-- 页脚：品牌 -->
+      <div class="footer_brand">
+        <img class="footer_logo_img" src="../images/brand/logo.png" alt="Noople Noodle House logo" loading="lazy">
+        <div class="footer_brand_text">
+          <p class="footer_name">Noople Noodle House</p>
+          <p class="footer_desc">
+            Noople Noodle House brings you a relaxed, no-rush dining experience,
+            featuring fresh noodles and crispy fried fish made to order.
+          </p>
+        </div>
+      </div>
+
+      <!-- 页脚：地址和电话 -->
+      <div class="footer_col">
+        <h2 class="footer_title">Visit</h2>
+        <div class="footer_visit">
+          <p class="footer_text">7-3003 Kingsway<br>Burnaby, BC</p>
+          <a class="footer_link" href="tel:+16044337807">604-433-7807</a>
+        </div>
+      </div>
+
+      <!-- 页脚：页面链接 -->
+      <div class="footer_col">
+        <h2 class="footer_title">Explore</h2>
+        <nav class="footer_links" aria-label="Footer">
+          <a class="footer_link" href="index.html">Home</a>
+          <a class="footer_link" href="menu.html">Menu</a>
+          <a class="footer_link" href="location.html">Location</a>
+          <a class="footer_link" href="press.html">Press</a>
+          <a class="footer_link" href="team.html">Team</a>
+          <a class="footer_link" href="photos.html">Photos</a>
+          <a class="footer_link" href="catering.html">Catering</a>
+        </nav>
+      </div>
+
+      <!-- 页脚：社交媒体（链接待确认，确定后替换 href） -->
+      <div class="footer_col">
+        <h2 class="footer_title">Follow</h2>
+        <div class="footer_social">
+          <a class="footer_social_link" href="#">
+            <span class="footer_social_icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="0.6" fill="currentColor"/></svg></span>
+            <span>Instagram</span>
+          </a>
+          <a class="footer_social_link" href="#" aria-label="小红书 Xiaohongshu">
+            <span class="footer_social_icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M8 8.6h6.6v3.2M6.8 11.8h10v2.9q0 1.2-1.6 1M11.4 6.2v11.6M16 6.6l.9.9"/></svg></span>
+            <span lang="zh-Hans">小红书</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="container">
+      <div class="footer_bottom">
+        <p>© 2026 Noople Noodle House</p>
+        <p>No Rush, Be Fresh</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
