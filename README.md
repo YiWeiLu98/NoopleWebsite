@@ -17,13 +17,14 @@ Noople Noodle House（牛婆婆面饺荟）餐厅官网，地址 7-3003 Kingsway
 | `html/team.html` | 团队 |
 | `html/photos.html` | 相册 |
 | `html/catering.html` | 宴会和外卖订餐 |
+| `html/group-deals.html` | 团购优惠 |
 
 ## 目录结构
 
 ```
 Noople_Website/
 ├── index.html               网址入口，自动打开 html/index.html
-├── html/                    七个页面
+├── html/                    八个页面
 ├── css/style.css            全站样式
 ├── js/script.js             汉堡菜单、轮播、进入动画、相册大图
 └── images/
@@ -81,11 +82,12 @@ python -m http.server 8000 --bind 127.0.0.1
 
 **更换其他页面的占位图**：修改 `<img>` 的 `src`，并删除 `is_placeholder` 类。
 
-**修改导航栏或页脚**：七个页面各有一份相同的代码，需要同步修改。
+**修改导航栏或页脚**：八个页面各有一份相同的代码，需要同步修改。
 
 ## 待补充
 
 - Order Now、Instagram 和小红书的正式链接（目前是 `href="#"`）
 - 营业时间
+- Group Deals 页面的微信、WhatsApp 和团购宣传图片
 - Press 和 Team 页面的正式内容
 - 其余菜品、团队和餐厅照片

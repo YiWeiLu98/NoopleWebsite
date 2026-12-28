@@ -3,8 +3,8 @@
    全站样式：公共部分在前，各页面样式按页面分段放在后面
 
    响应式断点：
-   - 电脑端 Desktop：1100px 以上（完整导航栏）
-   - 平板端 Tablet：768px – 1099px（汉堡菜单，多列布局适当减少列数）
+   - 电脑端 Desktop：1200px 以上（完整导航栏）
+   - 平板端 Tablet：768px – 1199px（汉堡菜单，多列布局适当减少列数）
    - 手机端 Mobile：767px 以下（汉堡菜单，单列布局）
      575px、374px 再做细节调整
 
@@ -300,7 +300,7 @@ h1, h2, h3, h4, p, blockquote{
 }
 
 /* 较窄的电脑屏幕：缩小间距，保证导航文字不拥挤 */
-@media (min-width: 1100px) and (max-width: 1279px){
+@media (min-width: 1200px) and (max-width: 1279px){
   .nav_container{
     gap: 20px;
   }
@@ -1092,6 +1092,37 @@ h1, h2, h3, h4, p, blockquote{
 }
 
 /* ==========================================================
+   团购页 group-deals（左右两栏复用 split_grid）
+========================================================== */
+.group_deals_section{
+  padding-top: clamp(40px, 6vw, 80px);
+  padding-bottom: clamp(56px, 8vw, 110px);
+}
+
+.group_deals_section .title_line{
+  margin-left: 0;
+}
+
+.group_deals_contact{
+  margin-top: 36px;
+  padding-left: 20px;
+  border-left: 3px solid var(--red);
+}
+
+.group_deals_line{
+  margin-top: 12px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.group_deals_label{
+  font-weight: 700;
+  color: var(--red);
+}
+
+/* ==========================================================
    页脚
 ========================================================== */
 .footer_section{
@@ -1255,9 +1286,9 @@ h1, h2, h3, h4, p, blockquote{
 }
 
 /* ==========================================================
-   响应式：平板端及以下（≤1099px）切换为汉堡菜单
+   响应式：平板端及以下（≤1199px）切换为汉堡菜单
 ========================================================== */
-@media (max-width: 1099px){
+@media (max-width: 1199px){
   .nav_bar{
     position: sticky;
     top: 0;

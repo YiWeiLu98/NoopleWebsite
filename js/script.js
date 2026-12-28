@@ -24,7 +24,7 @@
   if (!toggle || !mobile) return;
 
   var is_open = false;
-  var desktop_query = window.matchMedia('(min-width: 1100px)');
+  var desktop_query = window.matchMedia('(min-width: 1200px)');
 
   function setOpen(next) {
     is_open = next;
